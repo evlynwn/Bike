@@ -2,3 +2,34 @@
     --primary-color: #FFFFFF
     --secundary-color: #FE6767
 }
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+}
+.retangolo{
+    width: 700px;
+    height: 1000px;
+
+
+}
+span{
+    color: #545454;
+
+}
+a{
+    color: #FE6767;
+}
+    
+
+
+
+
+    
+
+
+}
